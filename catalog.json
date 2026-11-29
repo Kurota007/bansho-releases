@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "apps": [
     {
       "id": "acervo",
@@ -285,7 +285,24 @@
           "text": "Aviso de disco cheio e faxina automática"
         }
       ],
-      "screenshots": []
+      "screenshots": [
+        {
+          "src": "screens/chiri/1.jpg",
+          "caption": "Visão geral do disco"
+        },
+        {
+          "src": "screens/chiri/2.jpg",
+          "caption": "Mapa com o que dá pra apagar"
+        },
+        {
+          "src": "screens/chiri/3.jpg",
+          "caption": "Recomendações seguras"
+        },
+        {
+          "src": "screens/chiri/4.jpg",
+          "caption": "Mover e comprimir sem apagar"
+        }
+      ]
     },
     {
       "id": "proximo",
