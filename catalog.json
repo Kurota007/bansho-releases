@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "apps": [
     {
       "id": "acervo",
@@ -238,7 +238,24 @@
           "text": "Tema Sumi, AMOLED, escuro ou claro e cor de destaque"
         }
       ],
-      "screenshots": []
+      "screenshots": [
+        {
+          "src": "screens/sumi/1.jpg",
+          "caption": "Início com o que você está lendo"
+        },
+        {
+          "src": "screens/sumi/2.jpg",
+          "caption": "Página da obra, com aviso de capítulo faltando"
+        },
+        {
+          "src": "screens/sumi/3.jpg",
+          "caption": "Leitor (página, dupla ou webtoon)"
+        },
+        {
+          "src": "screens/sumi/4.jpg",
+          "caption": "Temas e cor de destaque"
+        }
+      ]
     },
     {
       "id": "chiri",
