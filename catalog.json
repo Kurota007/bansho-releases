@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 14,
   "apps": [
     {
       "id": "acervo",
@@ -195,46 +195,47 @@
       "id": "sumi",
       "name": "Sumi",
       "kind": "Leitor de mangás",
-      "description": "Sua biblioteca de mangás: lê pastas, CBZ, CBR e PDF, busca em fontes online pelo Suwayomi e lê da direita pra esquerda.",
+      "description": "Sua biblioteca de mangás com a Sumi: lê pastas, CBZ, CBR e PDF, busca em fontes online pelo Suwayomi e avisa quando sai capítulo novo.",
       "accent": "#6B8CFF",
       "icon": "icons/sumi.png",
+      "banner": "screens/sumi/banner.jpg",
       "productName": "Sumi",
       "exe": "Sumi.exe",
       "source": {
         "type": "github",
         "repo": "Kurota007/sumi-releases"
       },
-      "about": "O Sumi é a sua biblioteca de mangás no PC. Aponte as pastas onde eles ficam e ele monta a biblioteca sozinho, avisando quando aparece capítulo novo.\n\nCom o Suwayomi ligado, você busca em várias fontes online de uma vez, baixa capítulos e lê tudo no mesmo leitor: página única, dupla ou webtoon, da direita pra esquerda como mangá japonês.",
+      "about": "A Sumi é a sua biblioteca de mangás no PC. Aponte as pastas onde eles ficam e ela monta a biblioteca sozinha, avisa quando aparece capítulo novo e mostra se está faltando algum.\n\nCom o Suwayomi, que já vem junto, você busca em várias fontes online de uma vez, salva capítulos como CBZ pra ler sem internet e traz a biblioteca do Mihon do celular. Tudo no mesmo leitor: página única, dupla ou webtoon, da direita pra esquerda como mangá japonês.",
       "features": [
         {
           "icon": "book",
           "title": "Leitor completo",
-          "text": "Página única, dupla ou webtoon, com zoom e tela cheia"
-        },
-        {
-          "icon": "sync",
-          "title": "Direita pra esquerda",
-          "text": "Sentido de leitura salvo por mangá"
-        },
-        {
-          "icon": "list",
-          "title": "Pastas monitoradas",
-          "text": "Capítulos novos entram sozinhos na biblioteca"
-        },
-        {
-          "icon": "star",
-          "title": "Continuar lendo",
-          "text": "Volta exatamente na página onde parou"
+          "text": "Página única, dupla ou webtoon, zoom e marcadores"
         },
         {
           "icon": "search",
           "title": "Fontes online",
-          "text": "Busca e download pelas extensões do Suwayomi"
+          "text": "Busca em todas as extensões do Suwayomi de uma vez"
+        },
+        {
+          "icon": "list",
+          "title": "Pastas monitoradas",
+          "text": "Capítulos novos entram sozinhos e chega aviso no Windows"
+        },
+        {
+          "icon": "star",
+          "title": "Coleções",
+          "text": "Organize do seu jeito, além dos status de leitura"
+        },
+        {
+          "icon": "sync",
+          "title": "Traz do Mihon",
+          "text": "Importa o backup do celular com o que você já leu"
         },
         {
           "icon": "palette",
           "title": "Do seu jeito",
-          "text": "Tema AMOLED, escuro ou claro e cor de destaque"
+          "text": "Tema Sumi, AMOLED, escuro ou claro e cor de destaque"
         }
       ],
       "screenshots": []
@@ -303,6 +304,50 @@
           "caption": "Mover e comprimir sem apagar"
         }
       ]
+    },
+    {
+      "id": "kaizo",
+      "name": "Kaizō",
+      "kind": "Cheats pra jogos offline",
+      "description": "Diga um número que aparece no jogo e o Kaizō acha onde ele mora. Vida infinita, dinheiro, munição: vira um card com liga/desliga.",
+      "accent": "#F06A28",
+      "icon": "icons/kaizo.png",
+      "banner": "screens/kaizo/banner.jpg",
+      "productName": "Kaizo",
+      "exe": "Kaizo.exe",
+      "source": {
+        "type": "github",
+        "repo": "Kurota007/kaizo-releases"
+      },
+      "about": "O Kaizō é um jeito fácil de criar cheats pros seus jogos offline. Em vez de tabelas e endereços, ele vai perguntando: quanto de vida você tem agora? Tomou dano? Qual o valor novo? Em três ou quatro rodadas ele acha o lugar certo.\n\nCada cheat vira um card com liga/desliga, valor e tecla de atalho, e os cheats de cada jogo ficam num pacote que dá pra mandar pros amigos. Ele não conecta em jogos com anti-cheat: é só pra jogo offline.",
+      "features": [
+        {
+          "icon": "search",
+          "title": "Busca guiada",
+          "text": "Diga o valor ou só se aumentou ou diminuiu"
+        },
+        {
+          "icon": "game",
+          "title": "Cheats em cards",
+          "text": "Travar, definir ou somar, com liga/desliga"
+        },
+        {
+          "icon": "star",
+          "title": "Teclas de atalho",
+          "text": "F1, F2… funcionam com o jogo na frente"
+        },
+        {
+          "icon": "users",
+          "title": "Pacotes pra compartilhar",
+          "text": "Exporte os cheats de um jogo e mande pros amigos"
+        },
+        {
+          "icon": "sync",
+          "title": "Conecta sozinho",
+          "text": "Abriu um jogo que já tem cheats? Ele conecta na hora"
+        }
+      ],
+      "screenshots": []
     },
     {
       "id": "proximo",
