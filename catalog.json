@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "apps": [
     {
       "id": "acervo",
@@ -7,6 +7,7 @@
       "kind": "Músicas, vídeos e letras",
       "description": "Suas músicas e vídeos com playlists, curtidas e letras sincronizadas, tudo num lugar só.",
       "accent": "#2ADAED",
+      "banner": "screens/kanade/banner.jpg",
       "icon": "icons/kanade.png",
       "productName": "Kanade",
       "exe": "Kanade.exe",
@@ -14,7 +15,7 @@
         "type": "github",
         "repo": "Kurota007/acervo-releases"
       },
-      "about": "A Kanade junta as suas músicas e vídeos do PC num lugar só. Você aponta as pastas, a biblioteca se monta sozinha e você ouve ou assiste ali mesmo, com playlists, fila e a tela Tocando agora.\n\nAs letras aparecem sozinhas e acompanham a música quando tem versão sincronizada. Dá pra curtir o que você gosta, baixar do YouTube ou trazer playlists do Spotify, e quando a janela vai pra bandeja um mini player continua tocando.",
+      "about": "A Kanade junta as suas músicas e vídeos do PC num lugar só. Você aponta as pastas, a biblioteca se monta sozinha e você ouve ou assiste ali mesmo, com playlists, fila e a tela Tocando agora.\n\nAs letras aparecem sozinhas e acompanham a música quando tem versão sincronizada. Quando não tem, ela ouve a música e escreve a letra com IA, ou você sincroniza uma letra em texto tocando junto. Dá pra curtir o que você gosta, baixar do YouTube ou trazer playlists do Spotify, e quando a janela vai pra bandeja um mini player continua tocando — tudo com a cara dela e da Rin.",
       "features": [
         {
           "icon": "list",
@@ -30,6 +31,16 @@
           "icon": "text",
           "title": "Letras sincronizadas",
           "text": "Busca a letra sozinha e acompanha a música"
+        },
+        {
+          "icon": "mic",
+          "title": "Letra com IA",
+          "text": "Ouve a música e escreve a letra já sincronizada"
+        },
+        {
+          "icon": "sync",
+          "title": "Sincronize você mesmo",
+          "text": "Aperte Espaço a cada verso e a letra acompanha"
         },
         {
           "icon": "heart",
@@ -49,24 +60,32 @@
         {
           "icon": "palette",
           "title": "Do jeito dela",
-          "text": "Temas Kanade, Tinta, AMOLED e Papel"
+          "text": "Tema Kanade com as artes dela, além de Tinta, AMOLED e Papel"
         }
       ],
       "screenshots": [
         {
           "src": "screens/kanade/1.jpg",
-          "caption": "Playlists"
+          "caption": "Tela de boas-vindas"
         },
         {
           "src": "screens/kanade/2.jpg",
-          "caption": "Tocando agora"
+          "caption": "Biblioteca"
         },
         {
           "src": "screens/kanade/3.jpg",
-          "caption": "Downloads do YouTube e Spotify"
+          "caption": "Tocando agora, com a letra acompanhando a música"
         },
         {
           "src": "screens/kanade/4.jpg",
+          "caption": "Playlists e Curtidas"
+        },
+        {
+          "src": "screens/kanade/5.jpg",
+          "caption": "Criando a letra com IA"
+        },
+        {
+          "src": "screens/kanade/6.jpg",
           "caption": "Configurações e temas"
         }
       ],
