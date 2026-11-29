@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "apps": [
     {
       "id": "acervo",
@@ -235,6 +235,54 @@
           "icon": "palette",
           "title": "Do seu jeito",
           "text": "Tema AMOLED, escuro ou claro e cor de destaque"
+        }
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "chiri",
+      "name": "Chiri",
+      "kind": "Limpeza de disco",
+      "description": "Mostra o que ocupa espaço no seu PC e diz o que dá pra apagar, mover ou comprimir sem medo.",
+      "accent": "#5EEEC0",
+      "icon": "icons/chiri.png",
+      "productName": "Chiri",
+      "exe": "Chiri.exe",
+      "source": {
+        "type": "github",
+        "repo": "Kurota007/chiri-releases"
+      },
+      "about": "A Chiri varre a poeira digital antes que ela vire montanha. Ela escaneia seus discos, mostra tudo num mapa e separa o que é lixo seguro (temporários, caches, sobras de programas) do que vale revisar.\n\nQuando não dá pra apagar, ela libera espaço de outro jeito: move pastas grandes pra outro disco sem quebrar os programas ou comprime jogos com a compressão do próprio Windows. E fica de olho no relógio, avisando quando um disco está quase cheio.",
+      "features": [
+        {
+          "icon": "search",
+          "title": "Mapa do disco",
+          "text": "Tudo que ocupa espaço, com busca e cores por tipo e idade"
+        },
+        {
+          "icon": "star",
+          "title": "Recomendações seguras",
+          "text": "Diz o que pode apagar, o que revisar e o que não mexer"
+        },
+        {
+          "icon": "sync",
+          "title": "Mover e comprimir",
+          "text": "Libera espaço sem apagar nada, e dá pra desfazer"
+        },
+        {
+          "icon": "game",
+          "title": "Jogos e programas",
+          "text": "Acha jogos parados e desinstala limpando as sobras"
+        },
+        {
+          "icon": "list",
+          "title": "Duplicados",
+          "text": "Arquivos iguais pelo conteúdo, com as cópias extras já marcadas"
+        },
+        {
+          "icon": "screen",
+          "title": "De olho no disco",
+          "text": "Aviso de disco cheio e faxina automática"
         }
       ],
       "screenshots": []
