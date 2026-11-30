@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "apps": [
     {
       "id": "acervo",
@@ -8,7 +8,7 @@
       "description": "Suas músicas e vídeos com playlists, curtidas e letras sincronizadas, tudo num lugar só.",
       "accent": "#2ADAED",
       "banner": "screens/kanade/banner.jpg",
-      "icon": "icons/kanade-novo.png",
+      "icon": "icons/kanade-icone.png",
       "productName": "Kanade",
       "exe": "Kanade.exe",
       "source": {
