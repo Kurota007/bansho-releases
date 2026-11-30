@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "apps": [
     {
       "id": "acervo",
@@ -65,27 +65,27 @@
       ],
       "screenshots": [
         {
-          "src": "screens/kanade/1.jpg",
+          "src": "screens/kanade/kanade-novo-1.jpg",
           "caption": "Tela de boas-vindas"
         },
         {
-          "src": "screens/kanade/2.jpg",
+          "src": "screens/kanade/kanade-novo-2.jpg",
           "caption": "Biblioteca"
         },
         {
-          "src": "screens/kanade/3.jpg",
+          "src": "screens/kanade/kanade-novo-3.jpg",
           "caption": "Tocando agora, com a letra acompanhando a música"
         },
         {
-          "src": "screens/kanade/4.jpg",
+          "src": "screens/kanade/kanade-novo-4.jpg",
           "caption": "Playlists e Curtidas"
         },
         {
-          "src": "screens/kanade/5.jpg",
+          "src": "screens/kanade/kanade-novo-5.jpg",
           "caption": "Criando a letra com IA"
         },
         {
-          "src": "screens/kanade/6.jpg",
+          "src": "screens/kanade/kanade-novo-6.jpg",
           "caption": "Configurações e temas"
         }
       ],
