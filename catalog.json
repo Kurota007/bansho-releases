@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 19,
   "apps": [
     {
       "id": "acervo",
@@ -384,16 +384,6 @@
         }
       ],
       "screenshots": []
-    },
-    {
-      "id": "kirie",
-      "name": "Kirie",
-      "kind": "Cortes de vídeos e podcasts",
-      "status": "soon",
-      "badge": "Em andamento",
-      "description": "Acha os melhores momentos de vídeos e podcasts do YouTube e deixa os cortes prontos pra postar, com legendas automáticas.",
-      "accent": "#A855F7",
-      "icon": "icons/kirie.png"
     },
     {
       "id": "proximo",
