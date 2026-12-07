@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "apps": [
     {
       "id": "acervo",
@@ -104,7 +104,7 @@
       "exe": "Tsudoi.exe",
       "source": {
         "type": "generic",
-        "url": "http://localhost:7878/apps/desktop/",
+        "url": "https://desktop-dgbbm9v.tail80125f.ts.net/apps/desktop/",
         "serverFrom": {
           "appData": "Kurocord",
           "file": "config.json",
