@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "apps": [
     {
       "id": "acervo",
@@ -384,6 +384,72 @@
         }
       ],
       "screenshots": []
+    },
+    {
+      "id": "saihai",
+      "name": "Saihai",
+      "kind": "Mesa de RPG",
+      "description": "Fichas, campo de batalha e a Mesa do seu RPG: o mestre comanda pelo PC e os jogadores entram pelo app, navegador ou celular.",
+      "accent": "#C8283C",
+      "icon": "icons/saihai.png",
+      "banner": "screens/saihai/banner.jpg",
+      "productName": "Saihai",
+      "exe": "Saihai.exe",
+      "source": {
+        "type": "github",
+        "repo": "Kurota007/saihai-releases"
+      },
+      "about": "A Saihai é a mesa do seu RPG. O mestre guarda tudo no PC (fichas, bestiário, NPCs, mundo, campanha, viagens, crônicas e cemitério) e abre a Mesa para os jogadores, que entram pelo app, pelo navegador ou pelo celular.\n\nNo combate, cada um rola iniciativa, ataques, poderes e testes do próprio lugar, anda com o boneco no campo e vê a vida dos aliados, com névoa, ping, régua, desenho e chat com sussurro. Fora do combate, os mapas viram lugares ligados por portas: o grupo explora, toca nos pontos do mapa, conversa com os NPCs e pode até se separar, cada um vendo onde o próprio personagem está.\n\nO mestre continua no comando: pede testes em segredo, mostra cartas e imagens, escolhe quem está falando, toca a trilha de cada cena e fecha a sessão com um resumo para todos.",
+      "features": [
+        {
+          "icon": "game",
+          "title": "Campo de batalha",
+          "text": "Iniciativa, ataques, poderes, condições e criaturas grandes"
+        },
+        {
+          "icon": "users",
+          "title": "Mesa dos jogadores",
+          "text": "Cada um joga pelo app, navegador ou celular"
+        },
+        {
+          "icon": "search",
+          "title": "Exploração",
+          "text": "Pontos no mapa, testes secretos e lugares ligados por portas"
+        },
+        {
+          "icon": "chat",
+          "title": "Chat e sussurro",
+          "text": "Com todos ou só com um jogador"
+        },
+        {
+          "icon": "music",
+          "title": "Trilha e voz",
+          "text": "Música por cena e quem está falando, pronta pra Kowane"
+        },
+        {
+          "icon": "book",
+          "title": "Mundo e campanha",
+          "text": "Reinos, sessões, missões, viagens e crônicas"
+        }
+      ],
+      "screenshots": [
+        {
+          "src": "screens/saihai/1.jpg",
+          "caption": "O mestre explorando, com o pedido de um jogador"
+        },
+        {
+          "src": "screens/saihai/2.jpg",
+          "caption": "A Mesa do jogador: pontos do mapa e quem está falando"
+        },
+        {
+          "src": "screens/saihai/3.jpg",
+          "caption": "Combate à noite, com a ordem de iniciativa"
+        },
+        {
+          "src": "screens/saihai/4.jpg",
+          "caption": "A Mesa no celular"
+        }
+      ]
     },
     {
       "id": "proximo",
