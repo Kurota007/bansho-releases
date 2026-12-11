@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "apps": [
     {
       "id": "acervo",
@@ -448,6 +448,76 @@
         {
           "src": "screens/saihai/4.jpg",
           "caption": "A Mesa no celular"
+        }
+      ]
+    },
+    {
+      "id": "kowane",
+      "name": "Kowane",
+      "kind": "Voz e som do mestre",
+      "description": "O palco de voz e som do mestre de RPG: muda a sua voz ao vivo para cada personagem, toca os sons da mesa e os ambientes das cenas.",
+      "accent": "#7A5CFF",
+      "icon": "icons/kowane.png",
+      "banner": "screens/kowane/banner.jpg",
+      "productName": "Kowane",
+      "exe": "Kowane.exe",
+      "source": {
+        "type": "github",
+        "repo": "Kurota007/kowane-releases"
+      },
+      "about": "A Kowane é o palco de voz e som do mestre. Cada personagem vira uma máscara: mulher, criança, velho, goblin, demônio, fantasma e muitas outras vozes prontas, ajustadas para a altura da sua voz. Você troca de máscara com um atalho, mesmo jogando em outra janela, e a voz chega mudada no Tsudoi ou no Discord pelo cabo virtual.\n\nO soundboard toca portas, espadas, trovões e falas gravadas pelo teclado numérico, e as cenas deixam um ambiente tocando sem parar (taverna, chuva, masmorra), com troca suave entre elas. Para vozes ainda mais reais, dá para usar modelos de IA (RVC) pelo w-okada.\n\nCom a Saihai aberta, a Kowane troca sozinha para a voz de quem está falando, mostra os sons daquele NPC e coloca a cena de combate quando a batalha começa.",
+      "features": [
+        {
+          "icon": "mic",
+          "title": "Vozes ao vivo",
+          "text": "Mais de 30 vozes prontas e as suas próprias máscaras"
+        },
+        {
+          "icon": "music",
+          "title": "Soundboard",
+          "text": "Sons e falas no teclado numérico, com loop e volume"
+        },
+        {
+          "icon": "palette",
+          "title": "Cenas",
+          "text": "Ambientes em loop misturados, com troca suave"
+        },
+        {
+          "icon": "star",
+          "title": "Voz por IA",
+          "text": "Modelos RVC pelo w-okada"
+        },
+        {
+          "icon": "game",
+          "title": "Ligada à Saihai",
+          "text": "Troca a voz de quem fala e entra no combate sozinha"
+        },
+        {
+          "icon": "sync",
+          "title": "Atalhos e backup",
+          "text": "Funciona em segundo plano e guarda tudo no PC"
+        }
+      ],
+      "screenshots": [
+        {
+          "src": "screens/kowane/1.jpg",
+          "caption": "O Palco: voz ativa, sons do NPC e as cenas"
+        },
+        {
+          "src": "screens/kowane/2.jpg",
+          "caption": "Máscaras: cada voz com seus ajustes e NPCs"
+        },
+        {
+          "src": "screens/kowane/3.jpg",
+          "caption": "Soundboard com atalhos no teclado numérico"
+        },
+        {
+          "src": "screens/kowane/4.jpg",
+          "caption": "Cenas em loop, com o combate vindo da Saihai"
+        },
+        {
+          "src": "screens/kowane/5.jpg",
+          "caption": "Clonar voz: modelos de IA pelo w-okada"
         }
       ]
     },
